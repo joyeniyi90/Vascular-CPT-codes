@@ -8309,6 +8309,29 @@
       ],
       "totalWRVU": 7.58,
       "estCollections": 522.03
+    },
+    {
+      "id": "mxdx746kxjhrtfkdthp",
+      "date": "2026-12-03",
+      "time": "17:47",
+      "title": "36830 · AV graft creation – non-autogenous conduit (loop",
+      "notes": "",
+      "items": [
+        {
+          "code": "36830",
+          "desc": "AV graft creation – non-autogenous conduit (loop/straight graft)",
+          "cat": "Dialysis Access",
+          "sub": "AVG Creation",
+          "wrvu": 11.73,
+          "qty": 1,
+          "mods": [
+            "22"
+          ],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 11.73,
+      "estCollections": 807.85
     }
   ],
   "custom": [
