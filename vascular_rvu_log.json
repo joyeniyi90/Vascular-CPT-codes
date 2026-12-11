@@ -8557,6 +8557,37 @@
       ],
       "totalWRVU": 13.13,
       "estCollections": 904.26
+    },
+    {
+      "id": "mxiihd6vbnm5uo188cp",
+      "date": "2026-12-10",
+      "time": "22:54",
+      "title": "35566 · Bypass – femoral-tibial bypass (ie. Anterior tib",
+      "notes": "",
+      "items": [
+        {
+          "code": "35566",
+          "desc": "Bypass – femoral-tibial bypass (ie. Anterior tibial, posterior tibial, peroneal)",
+          "cat": "Peripheral Arterial",
+          "sub": "LE Bypass",
+          "wrvu": 31.54,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        },
+        {
+          "code": "35700",
+          "desc": "Reoperation – previous arterial bypass graft (add-on)",
+          "cat": "Peripheral Arterial",
+          "sub": "Vessel Exploration/Revision",
+          "wrvu": 3,
+          "qty": 1,
+          "mods": [],
+          "notes": "+Add-on code"
+        }
+      ],
+      "totalWRVU": 34.54,
+      "estCollections": 2378.77
     }
   ],
   "custom": [
