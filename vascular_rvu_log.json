@@ -8639,6 +8639,27 @@
       ],
       "totalWRVU": 11.56,
       "estCollections": 796.14
+    },
+    {
+      "id": "mxmof4672lijqgsnku7",
+      "date": "2026-12-13",
+      "time": "20:51",
+      "title": "35903 · Excision infected graft – extremity",
+      "notes": "",
+      "items": [
+        {
+          "code": "35903",
+          "desc": "Excision infected graft – extremity",
+          "cat": "Peripheral Arterial",
+          "sub": "Vessel Exploration/Revision",
+          "wrvu": 9.29,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 9.29,
+      "estCollections": 639.8
     }
   ],
   "custom": [
