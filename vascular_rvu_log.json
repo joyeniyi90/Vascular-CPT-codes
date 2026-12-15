@@ -8702,6 +8702,27 @@
       ],
       "totalWRVU": 13.13,
       "estCollections": 904.26
+    },
+    {
+      "id": "mxo4pb1x74wqzst7iqp",
+      "date": "2026-12-14",
+      "time": "21:15",
+      "title": "37609 · Ligation or biopsy – temporal artery (giant cell",
+      "notes": "",
+      "items": [
+        {
+          "code": "37609",
+          "desc": "Ligation or biopsy – temporal artery (giant cell arteritis workup/treatment)",
+          "cat": "Carotid",
+          "sub": "Vessel Ligation",
+          "wrvu": 2.97,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 2.97,
+      "estCollections": 204.54
     }
   ],
   "custom": [
