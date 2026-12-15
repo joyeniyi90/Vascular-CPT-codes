@@ -8660,6 +8660,27 @@
       ],
       "totalWRVU": 9.29,
       "estCollections": 639.8
+    },
+    {
+      "id": "mxo4ct3e6i0nbdnhkn",
+      "date": "2026-12-14",
+      "time": "21:05",
+      "title": "35301 · Carotid endarterectomy (CEA) – standard or with ",
+      "notes": "",
+      "items": [
+        {
+          "code": "35301",
+          "desc": "Carotid endarterectomy (CEA) – standard or with patch angioplasty",
+          "cat": "Carotid",
+          "sub": "CEA",
+          "wrvu": 20.63,
+          "qty": 1,
+          "mods": [],
+          "notes": "Most common CEA code"
+        }
+      ],
+      "totalWRVU": 20.63,
+      "estCollections": 1420.79
     }
   ],
   "custom": [
