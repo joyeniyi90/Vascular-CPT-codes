@@ -8723,6 +8723,47 @@
       ],
       "totalWRVU": 2.97,
       "estCollections": 204.54
+    },
+    {
+      "id": "mxo5t6ryz8rro8lpeel",
+      "date": "2026-12-14",
+      "time": "21:46",
+      "title": "37187 · Percutaneous venous thrombectomy – mechanical (D",
+      "notes": "",
+      "items": [
+        {
+          "code": "37187",
+          "desc": "Percutaneous venous thrombectomy – mechanical (DVT/PE), initial",
+          "cat": "Venous",
+          "sub": "DVT/IVC",
+          "wrvu": 7.59,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        },
+        {
+          "code": "37248",
+          "desc": "Venous PTA – balloon angioplasty, non-dialysis vein, initial vessel",
+          "cat": "Peripheral Arterial",
+          "sub": "pDVA",
+          "wrvu": 5.85,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        },
+        {
+          "code": "76937",
+          "desc": "Ultrasound guidance – vascular access with permanent image documentation",
+          "cat": "Imaging Guidance",
+          "sub": "Ultrasound Guidance",
+          "wrvu": 0.29,
+          "qty": 1,
+          "mods": [],
+          "notes": "Must save permanent image record"
+        }
+      ],
+      "totalWRVU": 10.66,
+      "estCollections": 734.15
     }
   ],
   "custom": [
