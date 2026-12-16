@@ -8764,6 +8764,37 @@
       ],
       "totalWRVU": 10.66,
       "estCollections": 734.15
+    },
+    {
+      "id": "mxqi03zmiuyhvwaprxr",
+      "date": "2026-12-16",
+      "time": "13:03",
+      "title": "37193 · IVC filter retrieval/removal – endovascular",
+      "notes": "",
+      "items": [
+        {
+          "code": "37193",
+          "desc": "IVC filter retrieval/removal – endovascular",
+          "cat": "Venous",
+          "sub": "DVT/IVC",
+          "wrvu": 6.92,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        },
+        {
+          "code": "76937",
+          "desc": "Ultrasound guidance – vascular access with permanent image documentation",
+          "cat": "Imaging Guidance",
+          "sub": "Ultrasound Guidance",
+          "wrvu": 0.29,
+          "qty": 1,
+          "mods": [],
+          "notes": "Must save permanent image record"
+        }
+      ],
+      "totalWRVU": 7.06,
+      "estCollections": 486.57
     }
   ],
   "custom": [
