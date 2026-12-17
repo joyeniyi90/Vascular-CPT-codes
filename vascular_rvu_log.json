@@ -8727,7 +8727,7 @@
     {
       "id": "mxo5t6ryz8rro8lpeel",
       "date": "2026-12-14",
-      "time": "21:46",
+      "time": "17:18",
       "title": "37187 · Percutaneous venous thrombectomy – mechanical (D",
       "notes": "",
       "items": [
@@ -8760,10 +8760,20 @@
           "qty": 1,
           "mods": [],
           "notes": "Must save permanent image record"
+        },
+        {
+          "code": "37249",
+          "desc": "Venous PTA – balloon angioplasty, non-dialysis vein, add'l vessel (add-on)",
+          "cat": "Peripheral Arterial",
+          "sub": "pDVA",
+          "wrvu": 2.9,
+          "qty": 1,
+          "mods": [],
+          "notes": "Add-on"
         }
       ],
-      "totalWRVU": 10.66,
-      "estCollections": 734.15
+      "totalWRVU": 13.56,
+      "estCollections": 933.88
     },
     {
       "id": "mxqi03zmiuyhvwaprxr",
