@@ -8887,6 +8887,27 @@
       ],
       "totalWRVU": 3.41,
       "estCollections": 234.85
+    },
+    {
+      "id": "mxtebycd5usr5xz43hl",
+      "date": "2026-12-16",
+      "time": "13:43",
+      "title": "36475 · Endovenous ablation – GSV/SSV, radiofrequency (R",
+      "notes": "",
+      "items": [
+        {
+          "code": "36475",
+          "desc": "Endovenous ablation – GSV/SSV, radiofrequency (RFA), 1st vein",
+          "cat": "Venous",
+          "sub": "Varicose Veins",
+          "wrvu": 5.17,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 5.17,
+      "estCollections": 356.06
     }
   ],
   "custom": [
