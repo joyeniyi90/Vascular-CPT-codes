@@ -9082,6 +9082,29 @@
       ],
       "totalWRVU": 19.96,
       "estCollections": 1374.65
+    },
+    {
+      "id": "my0igyrbkyafkowh6q9",
+      "date": "2026-12-22",
+      "time": "12:13",
+      "title": "27590 · Above-knee amputation (AKA) – thigh level",
+      "notes": "",
+      "items": [
+        {
+          "code": "27590",
+          "desc": "Above-knee amputation (AKA) – thigh level",
+          "cat": "Amputation",
+          "sub": "Above/Below Knee",
+          "wrvu": 13.13,
+          "qty": 1,
+          "mods": [
+            "58"
+          ],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 13.13,
+      "estCollections": 904.26
     }
   ],
   "custom": [
