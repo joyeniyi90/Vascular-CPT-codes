@@ -9061,6 +9061,27 @@
       ],
       "totalWRVU": 20,
       "estCollections": 1377.74
+    },
+    {
+      "id": "my0i35tyuj6xbpndz7o",
+      "date": "2026-12-21",
+      "time": "12:03",
+      "title": "35656 · Bypass without vein graft-femoral to popliteal",
+      "notes": "",
+      "items": [
+        {
+          "code": "35656",
+          "desc": "Bypass without vein graft-femoral to popliteal",
+          "cat": "Peripheral Arterial",
+          "sub": "Bypass Graft",
+          "wrvu": 19.96,
+          "qty": 1,
+          "mods": [],
+          "notes": ""
+        }
+      ],
+      "totalWRVU": 19.96,
+      "estCollections": 1374.65
     }
   ],
   "custom": [
